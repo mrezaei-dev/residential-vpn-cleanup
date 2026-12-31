@@ -2,6 +2,10 @@
 
 A lightweight Windows batch utility that stops and disables **Residential VPN** helper scheduled tasks and terminates lingering `sdk-agent` background processes.
 
+## Preview
+
+![Stop-ResidentialVPN.bat preview output](assets/preview.png)
+
 ## What It Does
 
 When you run `Stop-ResidentialVPN.bat`, it automatically requests Administrator privileges and performs three steps:
